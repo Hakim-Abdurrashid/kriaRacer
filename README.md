@@ -2,6 +2,23 @@
 
 **1st place of 7 cars at the F1Tenth race on 7 November 2026.** This is UCF airacer's car, and an AMD Kria KR260 drives it.
 
+## Gallery
+
+<table>
+<tr>
+<td><a href="docs/gallery/full/03_track_racing_IMG2444.jpg"><img src="docs/gallery/thumbs/03_track_racing_IMG2444.jpg" width="260" alt="Two cars on the start line"></a></td>
+<td><a href="docs/gallery/full/02_car_closeup_IMG2409.jpg"><img src="docs/gallery/thumbs/02_car_closeup_IMG2409.jpg" width="260" alt="A car up close"></a></td>
+<td><a href="docs/gallery/full/03_track_racing_IMG2392.jpg"><img src="docs/gallery/thumbs/03_track_racing_IMG2392.jpg" width="260" alt="Racing through a turn"></a></td>
+</tr>
+<tr>
+<td><a href="docs/gallery/full/01_pits_workbench_IMG2398.jpg"><img src="docs/gallery/thumbs/01_pits_workbench_IMG2398.jpg" width="260" alt="Tuning in the pits"></a></td>
+<td><a href="docs/gallery/full/12_winners_group_photo_IMG2470.jpg"><img src="docs/gallery/thumbs/12_winners_group_photo_IMG2470.jpg" width="260" alt="Winners with their medals"></a></td>
+<td><a href="docs/gallery/full/13_trophies_and_cars_IMG2500.jpg"><img src="docs/gallery/thumbs/13_trophies_and_cars_IMG2500.jpg" width="260" alt="Trophies and cars"></a></td>
+</tr>
+</table>
+
+**[See all 101 race-day photos →](docs/gallery/README.md)**
+
 Every 25 ms the lidar hands the KR260 1,081 distance readings. About 1.5 ms later the car has:
 
 - picked the most open direction;
@@ -18,7 +35,7 @@ There is no map and no planned line: the car decides each scan on its own. This 
 
 An interactive version is in [`docs/inside-blaze-racer.html`](docs/inside-blaze-racer.html). Download it and open it in a browser to step through the planner on any frame, play the lap, or hover the charts.
 
-**Contents:** [One-minute version](#explaining-it-in-one-minute) · [The car](#1-whats-on-the-car) · [How it sees](#2-how-it-sees-the-track) · [How it drives a lap](#3-how-it-drives-a-lap) · [Safety](#4-what-keeps-it-safe) · [Where the KR260 fits](#5-where-the-kr260-fits) · [How we tuned it](#6-how-we-tuned-it) · [Race day](#7-race-day) · [Glossary](#glossary) · [Repository layout](#repository-layout)
+**Contents:** [Gallery](#gallery) · [One-minute version](#explaining-it-in-one-minute) · [The car](#1-whats-on-the-car) · [How it sees](#2-how-it-sees-the-track) · [How it drives a lap](#3-how-it-drives-a-lap) · [Safety](#4-what-keeps-it-safe) · [Where the KR260 fits](#5-where-the-kr260-fits) · [How we tuned it](#6-how-we-tuned-it) · [Race day](#7-race-day) · [Glossary](#glossary) · [Repository layout](#repository-layout)
 
 ## Explaining it in one minute
 
